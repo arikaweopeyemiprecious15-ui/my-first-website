@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage Slider</title>
+</head>
+<link rel="icon" href="z.jpg">
+<style>
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Slider container */
+.slider {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Each slide */
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  animation: slideShow 8s infinite;
+  opacity: 0;
+}
+
+/* Slide 1 */
+.slide1 {
+  background-image: url("see.jpg"); /* Replace with your image */
+  animation-delay: 0s;
+}
+
+/* Slide 2 */
+.slide2 {
+  background-image: url("z.jpg"); /* Replace with your image */
+  animation-delay: 4s; /* Show after 4 seconds */
+}
+
+/* Animation keyframes */
+@keyframes slideShow {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  45% { opacity: 1; }
+  55% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* Content on slides */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+
+body{
+    background-image: url('see.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+header{
+    display: flex;
+    top: 0;
+    left: 0;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    justify-content: space-between;
+    box-shadow: 0 0 5px rgb(77, 75, 75);
+    animation: slideDown 1s ease-in-out;
+}
+header:hover{
+    box-shadow: 0 0 5px rgb(7, 7, 7);
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    margin-right: 50%;
+}
+h1{
+    text-transform: capitalize;
+    color: white;
+    margin-left: 20px;
+    font-weight: bolder;
+    font-size: 30px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+    font-size: 21px;
+}
+a:hover{
+    color: aqua;
+}
+li{
+    margin-right: 28px;
+}
+ul{
+    margin-left: 0.1%;
+}
+</style>
+<body>
+  <header>
+    <h1>Motun Pharma</h1>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="portfolio1.html">Portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="slider">
+    <div class="slide slide1">
+      <div class="content">
+        <h1>Welcome to Motun Pharma</h1>
+        <p>Your health is our mission.</p>
+      </div>
+    </div>
+    <header>
+      <h1>Motun Pharma</h1>
+      <nav>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="portfolio1.html">Portfolio</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="slide slide2">
+      <div class="content">
+        <h1>Trusted Healthcare</h1>
+        <p>We provide quality wellness solutions.</p>
+      </div>
+    </div>
+  </div>
+  <header>
+    <h1>Motun Pharma</h1>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="portfolio1.html">Portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+</body>
+</html>
